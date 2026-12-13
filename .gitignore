@@ -1,0 +1,6 @@
+/target/
+/out/
+.env
+*.jsonl.bak
+.DS_Store
+Thumbs.db
